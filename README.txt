@@ -1,4 +1,4 @@
-SOFTECH COMMUNICATION Bootstrap Website
+COM TEL Bootstrap Website
 ==========================
 
 Pages
